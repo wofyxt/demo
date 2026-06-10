@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Компания</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+
+    <header class="glass">
+        <div class="logo">
+            <span class="logo-icon">N</span>
+            <h1>Название</h1>
+        </div>
+        <nav>
+            <a href="index.html" class="nav-link active">Главная</a>
+            <a href="login.html" class="nav-link">Вход</a>
+            <a href="register.html" class="nav-link">Регистрация</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- СЛАЙДЕР -->
+        <section class="slider-container glass fade-in">
+            <div class="slider">
+                <img src="img1.jpg" alt="Slide 1" class="slide active">
+                <img src="img2.jpg" alt="Slide 2" class="slide">
+                <img src="img3.jpg" alt="Slide 3" class="slide">
+                <img src="img4.jpg" alt="Slide 4" class="slide">
+            </div>
+            <button class="slider-btn prev" aria-label="Предыдущий">&#10094;</button>
+            <button class="slider-btn next" aria-label="Следующий">&#10095;</button>
+            <div class="slider-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+            </div>
+        </section>
+  <section class="catalog-section fade-in">
+            <h2 class="section-title">Наши курсы и услуги</h2>
+            <div class="cards-grid">
+                
+                <!-- Карточка 1 -->
+                <article class="card glass">
+                    <img src="img1.jpg" alt="Курс 1" class="card-img">
+                    <div class="card-body">
+                        <h3 class="card-title">Курс 1</h3>
+                        <p class="card-desc">Текст</p>
+                        <div class="card-footer">
+                            <span class="card-price">Цена</span>
+                            <button class="btn-small">Подробнее</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Карточка 2 -->
+                <article class="card glass">
+                    <img src="img2.jpg" alt="Курс 2" class="card-img">
+                    <div class="card-body">
+                        <h3 class="card-title">Курс 2</h3>
+                        <p class="card-desc">Текст</p>
+                        <div class="card-footer">
+                            <span class="card-price">Цена</span>
+                            <button class="btn-small">Подробнее</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Карточка 3 -->
+                <article class="card glass">
+                    <img src="img3.jpg" alt="Курс 3" class="card-img">
+                    <div class="card-body">
+                        <h3 class="card-title">Курс 3</h3>
+                        <p class="card-desc">Текст</p>
+                        <div class="card-footer">
+                            <span class="card-price">Цена</span>
+                            <button class="btn-small">Подробнее</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+        <!-- ФОРМА ЗАЯВКИ -->
+        <section class="form-section fade-in">
+            <div class="form-card glass">
+                <div class="form-header">
+                    <span class="form-icon"></span>
+                    <h2>Оставить заявку</h2>
+                    <p class="form-subtitle">Заполните форму, и мы свяжемся с вами</p>
+                </div>
+                
+                <form id="applicationForm" class="form-body">
+                    <div class="form-group">
+                        <label for="course">Курс/Услуга</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon"></span>
+                             <select id="course" required>
+            <option value="1">Курс 1</option>
+            <option value="2">Курс 2</option>
+            <option value="3">Курс 3</option>
+        </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="startDate">Желаемая дата</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon"></span>
+                            <input type="text" id="startDate" placeholder="ДД.ММ.ГГГГ" required pattern="\d{2}\.\d{2}\.\d{4}">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Способ оплаты</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon"></span>
+                            <select id="payment" required>
+                                <option value="cash">Наличными</option>
+                                <option value="phone_transfer">Переводом по номеру телефона</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-animate">
+                        <span>Отправить заявку</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </form>
+                <p id="formMessage" class="message"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass">
+        <p>© 2026 Название. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

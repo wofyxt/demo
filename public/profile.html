@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои заявки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="logo-icon">N</span>
+            <h1>Название</h1>
+        </div>
+        <nav id="mainNav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="profile.html" class="nav-link active">Мои заявки</a>
+            <a href="#" class="nav-link" id="logoutBtn">Выход</a>
+        </nav>
+    </header>
+
+    <main class="profile-container fade-in">
+        <div class="profile-header">
+            <h2>📋 Мои заявки</h2>
+            <p id="userGreeting">Загрузка...</p>
+        </div>
+
+        <!-- БЛОК ЗАЯВОК -->
+        <section class="applications-section">
+            <h3>История заявок</h3>
+            <div id="applicationsList" class="applications-list">
+                <div class="loader">Загрузка заявок...</div>
+            </div>
+        </section>
+
+        <!-- БЛОК ОТЗЫВОВ -->
+        <section class="reviews-section">
+            <h3>Мои отзывы</h3>
+            <div id="reviewsList" class="reviews-list">
+                <p class="empty-text">У вас пока нет отзывов</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- МОДАЛЬНОЕ ОКНО ДЛЯ ОТЗЫВА -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-modal">&times;</span>
+            <h3>Оставить отзыв</h3>
+            <form id="reviewForm">
+                <input type="hidden" id="reviewAppId">
+                
+                <div class="form-group">
+                    <label>Оценка</label>
+                    <div class="rating-stars" id="ratingStars">
+                        <span class="star" data-value="1">★</span>
+                        <span class="star" data-value="2">★</span>
+                        <span class="star" data-value="3">★</span>
+                        <span class="star" data-value="4">★</span>
+                        <span class="star" data-value="5">★</span>
+                    </div>
+                    <input type="hidden" id="ratingValue" value="0">
+                </div>
+
+                <div class="form-group">
+                    <label for="reviewComment">Комментарий</label>
+                    <textarea id="reviewComment" rows="4" placeholder="Поделитесь впечатлениями о курсе..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-animate">Отправить отзыв</button>
+                <p id="reviewMessage" class="message"></p>
+            </form>
+        </div>
+    </div>
+
+    <footer class="glass">
+        <p>© 2026 Учебный Портал. Все права защищены.</p>
+    </footer>
+
+    <script src="profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="logo-icon">N</span>
+            <h1>Название</h1>
+        </div>
+        <nav>
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="login.html" class="nav-link active">Вход</a>
+            <a href="register.html" class="nav-link">Регистрация</a>
+        </nav>
+    </header>
+
+    <main class="auth-container fade-in">
+        <div class="auth-card glass">
+            <div class="auth-header">
+                <h2>Вход в систему</h2>
+                <p>Введите свои данные для продолжения</p>
+            </div>
+            
+            <form id="loginForm" class="auth-body">
+                <div class="form-group">
+                    <label for="logLogin">Логин</label>
+                    <input type="text" id="logLogin" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="logPassword">Пароль</label>
+                    <input type="password" id="logPassword" required>
+                </div>
+
+                <button type="submit" class="btn-animate">Войти</button>
+                <p class="auth-switch">Еще не зарегистрированы? <a href="register.html">Регистрация</a></p>
+            </form>
+            <p id="globalMessage" class="global-message"></p>
+        </div>
+    </main>
+
+    <footer class="glass">
+        <p>© 2026 Учебный Портал. Все права защищены.</p>
+    </footer>
+
+    <script src="login.js"></script>
+</body>
+</html>

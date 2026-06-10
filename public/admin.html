@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="logo-icon">N</span>
+            <h1>Название</h1>
+        </div>
+        <nav id="mainNav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="admin.html" class="nav-link active">Админка</a>
+            <a href="#" class="nav-link" id="logoutBtn">Выход</a>
+        </nav>
+    </header>
+
+    <main class="admin-container fade-in">
+        <div class="admin-header">
+            <h2>Управление заявками</h2>
+            
+            <!-- ФИЛЬТРАЦИЯ (Требование КОД) -->
+            <div class="filter-bar">
+                <label for="statusFilter">Фильтр по статусу:</label>
+                <select id="statusFilter">
+                    <option value="">Все заявки</option>
+                    <option value="Новая">Новая</option>
+                    <option value="Идет обучение">Идет обучение</option>
+                    <option value="Обучение завершено">Обучение завершено</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- ТАБЛИЦА ЗАЯВОК -->
+        <div class="table-wrapper">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>ФИО пользователя</th>
+                        <th>Курс</th>
+                        <th>Дата начала</th>
+                        <th>Оплата</th>
+                        <th>Статус</th>
+                        <th>Действие</th>
+                    </tr>
+                </thead>
+                <tbody id="applicationsTableBody">
+                    <tr><td colspan="7" class="loading-text">Загрузка данных...</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ПАГИНАЦИЯ (Требование КОД) -->
+        <div class="pagination" id="paginationControls">
+            <button id="prevPage" class="btn-small" disabled>← Назад</button>
+            <span id="pageInfo">Страница 1</span>
+            <button id="nextPage" class="btn-small">Вперед →</button>
+        </div>
+    </main>
+
+    <!-- ВСПЛЫВАЮЩЕЕ СООБЩЕНИЕ (TOAST) (Требование КОД) -->
+    <div id="toast" class="toast"></div>
+
+    <footer class="glass">
+        <p>© 2026 Название. Все права защищены.</p>
+    </footer>
+
+    <script src="admin.js"></script>
+</body>
+</html>
